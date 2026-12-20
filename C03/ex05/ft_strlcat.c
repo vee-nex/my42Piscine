@@ -42,17 +42,3 @@ unsigned int	ft_strlcat(char *dest, char *src, unsigned int size)
 	dest[dest_len + i] = '\0';
 	return (dest_len + src_len);
 }
-
-#include <stdio.h>
-
-int main(void)
-{
-	char str[32] = "Cihan";
-
-	char *str2 = "Aaaaaaaaaaaaaaaaaaaaaaaaaa";
-	int result = strlcat(str, str2, 3);
-	printf("result	: %d\n", result);
-	printf("dest	: %s\n", str);
-	printf("dest_len %d\n", str_len(str));
-	
-}
