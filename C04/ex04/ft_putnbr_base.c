@@ -80,9 +80,3 @@ void	ft_putnbr_base(int nbr, char *base)
 		ft_putchar(base[nb % len]);
 	}
 }
-
-#include <stdio.h>
-int main(void)
-{
-	ft_putnbr_base(137, "Cihan");	
-}
