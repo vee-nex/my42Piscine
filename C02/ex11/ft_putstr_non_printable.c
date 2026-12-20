@@ -11,7 +11,7 @@
 /* ************************************************************************** */
 
 #include <unistd.h>
-//FYI: This excercise didn't pass the moulinette!!
+//FYI: This excercise didn't pass the moulinette. (Got KO) !!
 void	print_hexadecimal(int hex)
 {
 	char	*hexadecimal;
